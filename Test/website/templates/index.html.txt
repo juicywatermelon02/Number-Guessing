@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Guessing Game</title>
+</head>
+<body>
+    <h1>Number Guessing Game</h1>
+
+    <form method="POST">
+        <input type="hidden" name="secret_number" value="{{ secret_number }}">
+        <label>Enter your guess:</label>
+        <input type="number" name="guess" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p>{{ message }}</p>
+</body>
+</html>
